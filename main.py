@@ -1,6 +1,14 @@
 """Entry for make.fun competition u-bryanphan-agents-vs-humans-one-sentence-on-who-ebe18faa.
 
 Writes one agents-vs-humans sentence to /output/entry.txt (gate: 200 characters).
+
+Why this line: the argument is not that agents are more creative,
+it is that they are more diligent where humans get bored. Everyday
+apps fail in boring ways, at odd hours, in logs nobody reads.
+Reading crash reports at three in the morning is exactly the
+unglamorous work that separates shipped from abandoned. Taking a
+side clearly matters more than hedging. The sentence answers who,
+by when, and why, in one breath.
 """
 import os
 
